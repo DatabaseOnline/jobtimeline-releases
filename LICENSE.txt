@@ -1,6 +1,6 @@
 SQLTREEO JOB TIMELINE END-USER LICENSE AGREEMENT
 
-Version 1.0, 3 October 2026
+Version 1.2, 3 December 2026
 
 This End-User License Agreement ("Agreement") is a legal agreement between you (an individual or a single legal entity, "you") and Databaseonline, Roosendaal, the Netherlands, trading as SQLTreeo, www.sqltreeo.com ("SQLTreeo", "we") for the SQLTreeo Job Timeline software, consisting of the SQLTreeo Job Timeline desktop application, related documentation and any updates SQLTreeo makes available (together the "Software").
 
@@ -52,11 +52,12 @@ You may not, and may not allow others to:
 (g) use the Software in breach of applicable law or of the rights of third parties.
 
 
-6. License verification and updates
+6. License verification, start reports and updates
 
 6.1 The Software verifies a License Key online with the SQLTreeo license service. During verification the Software transmits the License Key, the name entered as licensee, the computer name, the Software version and the IP address of the connection. Verified keys keep working for 30 days without a connection; a key that cannot be verified for a longer period is treated as unverified until the next successful verification.
-6.2 The Software checks for updates at startup and periodically while it runs, by contacting the SQLTreeo Job Timeline release feed. Only the request needed to read the list of releases is made. Automatic update checks can be switched off in the settings of the Software.
-6.3 No job definitions, job history, database contents, server names, connection details or passwords are ever transmitted to SQLTreeo. Connection details and the history archive stay on your computer; passwords you choose to save are encrypted with Windows Data Protection for your user account. The diagnostics report is created only when you ask for it and leaves your computer only if you send it.
+6.2 When the Software starts, it reports the start to the SQLTreeo license service, so that SQLTreeo can see which versions are in use and where. The report contains the Software version, a random identifier that the Software creates once for its installation, the License Key if one has been entered, the computer name, the time zone and language settings, the versions of Windows and .NET, and the IP address of the connection. With the start report the Software sends a run report about its use since the previous report, if there is anything to report: how many servers were added and how many of them could not be read; how often each view was opened; how often the Software started with only the free features of section 2.3, how often it asked for a License Key and how often the purchase page was opened; how often a License Key was entered, an update was installed, the server list was exported and the diagnostics report was saved or copied; how many earlier runs ended without being closed normally; and the errors that occurred, each with the type of error, the places in the Software where it occurred, the SQL Server or Windows error number, the Software version, and how often and when it occurred. Error messages, file names, folder paths, the names of servers, databases, jobs and logins, and anything the Software reads from a server are never part of the run report. The run report is kept on your computer until the license service has received it. SQLTreeo uses the start and run reports only to see which versions of the Software are in use and where, how the Software is used, and to find and fix errors. Nothing is checked or limited on the basis of these reports, and the Software works the same if they cannot be delivered.
+6.3 The Software checks for updates at startup and periodically while it runs, by contacting the SQLTreeo Job Timeline release feed. Only the request needed to read the list of releases is made. Automatic update checks can be switched off in the settings of the Software.
+6.4 No job definitions, job history, database contents, server names, connection details or passwords are ever transmitted to SQLTreeo. Connection details and the history archive stay on your computer; passwords you choose to save are encrypted with Windows Data Protection for your user account. The diagnostics report is created only when you ask for it and leaves your computer only if you send it.
 
 
 7. Your data and your responsibilities
